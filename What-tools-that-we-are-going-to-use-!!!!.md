@@ -10,3 +10,5 @@
 * React router DOM 
 * Jest 
 * Ezyme - react (Asking for a substitute) 
+* nodemon
+* Boilerplate 
