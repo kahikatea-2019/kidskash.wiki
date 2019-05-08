@@ -12,3 +12,4 @@ The components are .....
 * TaskList.jsx
 * WishList.jsx
 * StarBank.jsx
+* Journal.jsx
