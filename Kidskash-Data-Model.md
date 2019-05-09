@@ -13,10 +13,10 @@ id | username | password |
 
 ### Child table
 
-id | username | password |parents_id|
----|----------|----------|----------|
-1  | Joni     | #        | 1        |
-2  | Jenny    | #        | 2        |
+id | username | display-URL |parents_id|
+---|----------|-------------|----------|
+1  | Joni     | image       | 1        |
+2  | Jenny    | image       | 2        |
 
 ### Tasks table
 
