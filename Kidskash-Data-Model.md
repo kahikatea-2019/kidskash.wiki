@@ -11,7 +11,7 @@ id | username | password |
 1  | Jane     | #        | 
 2  | John     | #        | 
 
-### Child table
+### Children table
 
 id | username | display-URL |parents_id|
 ---|----------|-------------|----------|
