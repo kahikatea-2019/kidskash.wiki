@@ -13,7 +13,7 @@ id | username | password |
 
 ### Children table
 
-id | username | display-URL |parents_id|
+id |child-name| display-URL |parents_id|
 ---|----------|-------------|----------|
 1  | Joni     | image       | 1        |
 2  | Jenny    | image       | 2        |
