@@ -1,0 +1,41 @@
+### This is a guide - if you feel changes are needed please talk to other team member.  
+### Details of seed information below.
+
+
+***
+
+### Parents table
+
+id | username | password |
+---|----------|----------|
+1  | Jane     | #        | 
+2  | John     | #        | 
+
+### Child table
+
+id | username | password |parents_id|
+---|----------|----------|----------|
+1  | Joni     | #        | 1        |
+2  | Jenny    | #        | 2        |
+
+### Tasks table
+
+id | content       | stars |parents_id|
+---|---------------|-------|----------|
+1  | wash dishes   |  3    | 1        |
+2  | finish reading|  4    | 1        |
+
+### Wish-lists table
+
+id | content       | stars |parents_id|child_id |
+---|---------------|-------|----------|---------|
+1  | lollipop      |  ?    | 1        | 1       |
+2  | new toy       |  ?    | 1        | 1       |
+
+### Journal table
+
+id | content                | parents_id |
+---|------------------------|------------|
+1  | nice job               | 1          | 
+2  | not finish the task    | 1          | 
+
