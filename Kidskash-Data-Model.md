@@ -27,10 +27,10 @@ id | content       | stars |parents_id|
 
 ### Wishes table
 
-id | content       | stars |parents_id|child_id |
----|---------------|-------|----------|---------|
-1  | lollipop      |  ?    | 1        | 1       |
-2  | new toy       |  ?    | 1        | 1       |
+id | content       | stars |parents_id|children_id |
+---|---------------|-------|----------|------------|
+1  | lollipop      |  ?    | 1        | 1          |
+2  | new toy       |  ?    | 1        | 1          |
 
 ### Journal table
 
