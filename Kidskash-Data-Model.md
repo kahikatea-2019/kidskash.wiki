@@ -25,7 +25,7 @@ id | content       | stars |parents_id|
 1  | wash dishes   |  3    | 1        |
 2  | finish reading|  4    | 1        |
 
-### Wish-lists table
+### Wishes table
 
 id | content       | stars |parents_id|child_id |
 ---|---------------|-------|----------|---------|
