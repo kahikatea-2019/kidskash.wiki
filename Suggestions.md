@@ -1,10 +1,6 @@
 # If you have anything on your mind leave one and we can talk about !
 # Extra tickets we may need:
-- Navigation with Login/Register/Dashboard
-- Add other components to the dashboard component
-header,task,such as...
-- Create a GET route to get a task/wishlist from the DB
-- get task content from Api
+[] get task content from Api
 - get task status from Api
 - Create action and reducer for task content
 - create action and reducer for task status
