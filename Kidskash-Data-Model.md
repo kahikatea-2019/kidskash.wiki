@@ -17,9 +17,9 @@ id |child_name| display_URL |parents_id|
 ---|----------|-------------|----------|
 1  | Amy      | image       | 1        |
 2  | BamBam   | image       | 2        |
-3  | Dani     | image       | 2        |
-4  | Ete      | image       | 2        |
-5  | Philip   | image       | 2        |
+3  | Dani     | image       | 3        |
+4  | Ete      | image       | 4        |
+5  | Philip   | image       | 5        |
 
 ### Tasks table
 
